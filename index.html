@@ -1,0 +1,2060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajat Bhandari | Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;500;700&family=Inter:wght@200;300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  <style>
+    /* DESIGN TOKENS */
+    :root {
+      --color-white: #ffffff;
+      --color-bg-main: #060606;
+      --color-bg-dark: #0a0a0a;
+      --color-gray-dark: #1a1a1a;
+      --color-white-85: rgba(255, 255, 255, 0.85);
+      --color-white-65: rgba(255, 255, 255, 0.65);
+      --color-white-50: rgba(255, 255, 255, 0.50);
+      --color-white-20: rgba(255, 255, 255, 0.20);
+      --color-white-10: rgba(255, 255, 255, 0.10);
+      --color-white-06: rgba(255, 255, 255, 0.06);
+      --color-black-50: rgba(6, 6, 6, 0.50);
+      --color-black-06: rgba(6, 6, 6, 0.06);
+
+      --font-display: 'Inter', sans-serif;
+      --font-body: 'Geist Mono', monospace;
+      --font-base: 'Inter', sans-serif;
+    }
+
+    html, html {
+      scroll-behavior: smooth;
+    }
+    body {
+      overflow-x: hidden;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--color-bg-main);
+      color: var(--color-white);
+      font-family: var(--font-base);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .bg-grid-wrapper {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      display: flex;
+      justify-content: space-evenly;
+      pointer-events: none;
+      mask: radial-gradient(112% 108% at 56.2% -11.3%, #000 90.13%, transparent 100%);
+      -webkit-mask: radial-gradient(112% 108% at 56.2% -11.3%, #000 90.13%, transparent 100%);
+    }
+    .bg-grid-line {
+      width: 1px;
+      height: 100%;
+      background-color: var(--color-white-06);
+    }
+
+    .layout-container {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 100px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 160px;
+    }
+
+    
+    /* Hero Inner Container to constrain text */
+    .hero-inner-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      display: flex;
+      justify-content: flex-start;
+      margin-top: -180px;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      padding: 150px 0 60px;
+      min-height: 800px;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .hero-content-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      gap: 36px;
+      max-width: 100%;
+      padding: 0 40px 0 40px;
+    }
+
+    .h1 { 
+      font-family: var(--font-display); 
+      font-size: 100px; 
+      font-weight: 400; 
+      letter-spacing: -0.03em; 
+      line-height: 1.1em; 
+      margin: 0; 
+    }
+    
+    .hero-subtext {
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--color-white-85);
+      line-height: 1.5;
+      max-width: 400px;
+      margin: 0;
+    }
+
+    @media (max-width: 1199px) {
+      .hero-content-wrapper { max-width: 60%; }
+      .h1 { font-size: 80px; }
+    }
+    @media (max-width: 809px) {
+      .hero-section { flex-direction: column; padding: 120px 0 60px; }
+      .hero-content-wrapper { max-width: 100%; padding: 0 20px; }
+      .h1 { font-size: 54px; }
+    }
+
+    /* About Section */
+        .about-label-wrapper {
+      display: inline-flex;
+      margin: 0 auto;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .about-label-wrapper svg {
+      height: 8px;
+      width: auto;
+      fill: var(--color-white);
+    }
+
+    .about-label {
+      font-family: var(--font-body);
+      font-size: 18px;
+      color: var(--color-white);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .about-section {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      padding: 0 40px;
+      align-items: center;
+    }
+    .about-title {
+      font-family: var(--font-display);
+      font-size: 63px;
+      font-weight: 400;
+      letter-spacing: -2.8px;
+      line-height: 71px;
+      margin: 0;
+    }
+        
+
+    
+    .about-top-row {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 60px;
+      width: 100%;
+    }
+    .about-top-row p {
+      flex: 1;
+      max-width: 800px;
+    }
+    
+    .about-box {
+      flex: 0 0 240px;
+      width: 240px;
+      height: 240px;
+      background-color: var(--color-white-06);
+      border: 1px solid var(--color-white-10);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px;
+      position: relative;
+    }
+    .stat-icon {
+      align-self: flex-end;
+    }
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: 54px;
+      font-weight: 400;
+      color: var(--color-white);
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .stat-label {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--color-white-85);
+      line-height: 1.6em;
+    }
+
+    /* old about-box overridden */
+    .about-box-old {
+      flex: 1;
+      max-width: 400px;
+      background-color: var(--color-white-06);
+      border: 1px solid var(--color-white-10);
+      border-radius: 8px;
+      min-height: 200px;
+    }
+    @media (max-width: 809px) {
+      .about-top-row {
+        flex-direction: column;
+      }
+      
+    .about-box {
+      flex: 0 0 240px;
+      width: 240px;
+      height: 240px;
+      background-color: var(--color-white-06);
+      border: 1px solid var(--color-white-10);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px;
+      position: relative;
+    }
+    .stat-icon {
+      align-self: flex-end;
+    }
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: 54px;
+      font-weight: 400;
+      color: var(--color-white);
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .stat-label {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--color-white-85);
+      line-height: 1.6em;
+    }
+
+    /* old about-box overridden */
+    .about-box {
+        max-width: 100%;
+        min-height: 300px;
+      }
+    }
+
+    .about-text {
+      display: flex;
+      flex-direction: column;
+      gap:  20px;
+      width: 100%;
+    }
+    
+    .about-text p {
+      font-family: var(--font-display);
+      font-size:  26px;
+      font-weight:   200;
+      color: var(--color-white);
+      letter-spacing: -0.03em;
+      line-height: 1.2em;
+      margin: 0;
+      max-width: 800px;
+      text-align: center;
+      align-self: center;
+    }
+    
+    
+    .about-text p {
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 809px) {
+      .h1 { font-size: 48px; }
+          .about-label-wrapper {
+      display: inline-flex;
+      margin: 0 auto;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .about-label-wrapper svg {
+      height: 8px;
+      width: auto;
+      fill: var(--color-white);
+    }
+
+    .about-label {
+      font-family: var(--font-body);
+      font-size: 18px;
+      color: var(--color-white);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .about-section { grid-template-columns: 1fr; }
+    }
+  
+    .hero-bg-wrapper {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      -webkit-mask: radial-gradient(112% 108% at 56.2% -11.3%, #000 90.13%, transparent 100%);
+      mask: radial-gradient(112% 108% at 56.2% -11.3%, #000 90.13%, transparent 100%);
+    }
+    .hero-noise {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://framerusercontent.com/images/6mcf62RlDfRfU61Yg5vb2pefpi4.png?width=256&height=256');
+      background-repeat: repeat;
+      background-position: left top;
+      background-size: 93.5px auto;
+      z-index: 1;
+      opacity: 0.1;
+    }
+    .hero-video-container {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-video-container video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    
+      filter: contrast(1.44) grayscale(1);
+    }
+    
+    /* Make Hero Section Full Height so bg shows nicely */
+    .hero-section {
+      position: relative;
+      min-height: 800px;
+      justify-content: center;
+      z-index: 1;
+    }
+
+
+.cs-section { width: 100% !important; display: block !important; opacity: 1 !important; visibility: visible !important; min-height: 800px; 
+      
+      
+      background-color: #e5e5e5;
+      color: var(--color-bg-main);
+      font-family: var(--font-base);
+      font-size: 12px;
+      line-height: 1.2;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      
+      position: relative;
+      z-index: 2;
+      
+      
+      padding-bottom: 100px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Grid layout: 4 columns */
+    .cs-header-grid {
+      position: relative; z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      width: 100%;
+      margin-bottom: 80px;
+    }
+
+    /* Header text starts in column 2 and spans 2 columns */
+    .cs-header-content {
+      grid-column: 2 / span 2; 
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 0 40px; 
+    }
+
+    .cs-label-wrapper {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cs-label-wrapper svg {
+      height: 8px;
+      width: auto;
+      fill: var(--color-bg-main);
+    }
+
+    .cs-label {
+      font-family: var(--font-body);
+      font-size: 18px;
+      color: var(--color-bg-main);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .cs-header-content .h2 {
+      letter-spacing: -0.04em;
+      line-height: 0.95em;
+    }
+
+    .p-header {
+      font-family: var(--font-base);
+      font-size:  20px;
+      font-weight: 500;
+      line-height: 1.2em;
+      color: var(--color-bg-main);
+      max-width:  100%;
+    }
+
+    /* Table Rows - 4 Columns */
+    .cs-row {
+      position: relative; z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      width: 100%;
+      border-top: 1px solid var(--color-black-06);
+      transition: background-color 0.2s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .cs-row:last-child {
+      border-bottom: 1px solid var(--color-black-06);
+    }
+    
+    .cs-row:hover {
+      background-color: rgba(255,255,255,0.4);
+    }
+
+    .cs-col {
+      padding: 40px 40px;
+    }
+
+    /* Col 1: Logo */
+    .cs-logo {
+      grid-column: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cs-logo img {
+      height: 64px;
+      width: auto;
+      opacity: 0.8;
+      filter: grayscale(100%) contrast(1.2);
+      transition: all 0.3s ease;
+    }
+    .cs-row:hover .cs-logo img {
+      filter: grayscale(0%) contrast(1);
+      opacity: 1;
+    }
+
+    /* Col 2: Year */
+    .cs-year {
+      grid-column: 2;
+      padding-top: 40px;
+      font-family: var(--font-body);
+      font-size: 11px;
+      color: var(--color-black-50);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cs-metric {
+      font-family: var(--font-display);
+      font-size: 48px;
+      font-weight: 500;
+      color: var(--color-bg-main);
+    }
+    .cs-metric-label {
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 300;
+      color: rgba(6, 6, 6, 0.7);
+    }
+
+    /* Col 3: Title & Desc */
+    .cs-info {
+      grid-column: 3 / span 2;
+      grid-row: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 40px;
+      padding-right: 18%; /* Reduced width by roughly 18% */
+    }
+    .cs-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.3em;
+      letter-spacing: 0.02em;
+      color: #060606;
+    }
+    .cs-desc {
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.5em;
+      letter-spacing: 0em;
+      color: rgba(6, 6, 6, 0.7);
+    }
+    .cs-desc strong {
+      font-weight: 600;
+      color: var(--color-bg-main);
+    }
+
+    /* Col 4: Arrow */
+    .cs-arrow {
+      grid-column: 4;
+      grid-row: 1;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 40px;
+      font-family: var(--font-body);
+      font-size: 16px;
+      color: var(--color-bg-main);
+    }
+
+  
+
+    /* STATS BANNER */
+    .stats-banner {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--color-white-06);
+      border-bottom: 1px solid var(--color-white-06);
+      background-color: transparent;
+      z-index: 10;
+      position: relative;
+    }
+    
+    .stats-col {
+      padding: 60px 40px;
+      border-right: 1px solid var(--color-white-06);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      min-height: 280px;
+      position: relative;
+    }
+    .stats-col:last-child {
+      border-right: none;
+    }
+    .stats-top-row {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      align-items: flex-start;
+    }
+    .stats-corner-icon {
+      margin-top: 8px;
+    }
+    .stats-desc {
+      font-family: var(--font-mono, monospace);
+      font-size: 11px;
+      line-height: 1.6;
+      color: var(--color-white-60);
+      margin-top: auto;
+      max-width: 80%;
+    }
+
+    
+    .stats-icon {
+      position: absolute;
+      top: 40px;
+      right: 40px;
+      opacity: 0.3;
+    }
+    .stats-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--color-white);
+    }
+    
+    .stats-content {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .stats-number {
+      font-family: var(--font-body);
+      font-size: 54px;
+      font-weight: 300;
+      color: var(--color-white);
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+    
+    .stats-label {
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--color-white-50);
+      line-height: 1.6em;
+      max-width: 200px;
+    }
+
+    @media (max-width: 809px) {
+      .stats-banner {
+        grid-template-columns: 1fr;
+      }
+      .stats-col {
+        border-right: none;
+        border-bottom: 1px solid var(--color-white-06);
+        min-height: 200px;
+      }
+      .stats-col:last-child {
+        border-bottom: none;
+      }
+      .stats-col.empty {
+        display: none;
+      }
+    }
+
+
+    .global-noise {
+      position: fixed;
+      top: 0; right: 0; bottom: 0; left: 0;
+      background-image: url('https://framerusercontent.com/images/6mcf62RlDfRfU61Yg5vb2pefpi4.png?width=256&height=256');
+      background-repeat: repeat;
+      background-size: 93.5px auto;
+      opacity: 0.13;
+      pointer-events: none;
+      z-index: 0; /* Sits behind z-index 1 content and z-index 2 white background */
+    }
+
+    /* FOOTER SECTION */
+    .site-footer {
+      width: 100%;
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--color-white-06);
+      
+    }
+    .footer-links-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      
+    }
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 80px 40px;
+    }
+    .footer-col.col-logo {
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 10px;
+    }
+    .footer-logo-svg {
+      width: 48px;
+      height: auto;
+      fill: var(--color-white);
+    }
+    .footer-heading {
+      font-family: var(--font-body);
+      font-size: 10px;
+      color: var(--color-white-50);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+    }
+    .footer-col a {
+      font-family: var(--font-base);
+      font-size: 13px;
+      color: var(--color-white-85);
+      text-decoration: none;
+      font-weight: 400;
+      transition: color 0.2s ease;
+    }
+    .footer-col a:hover {
+      color: var(--color-white);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    
+    /* Prevent underline on button links inside footer */
+    .footer-col a.footer-btn:hover {
+      text-decoration: none;
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      background-color: var(--color-white-06);
+      color: var(--color-white-85);
+      transition: background-color 0.2s ease, color 0.2s ease;
+      text-decoration: none;
+    }
+    .social-link:hover {
+      background-color: var(--color-white-20);
+      color: var(--color-white);
+    }
+    .social-link svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+    
+    .footer-massive-text-wrapper {
+      border-top: 1px solid var(--color-white-06);
+      padding: 40px 40px 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      overflow: hidden;
+    }
+    .footer-massive-text {
+      font-family: var(--font-display);
+      font-size: 26.5vw;
+      font-weight: 900;
+      line-height: 0.73;
+      letter-spacing: -0.05em;
+      color: #e5e5e5;
+      text-transform: lowercase;
+      margin: 0;
+      padding: 0;
+      white-space: nowrap;
+    }
+    
+    .footer-copyright {
+      padding: 30px 40px 60px;
+      text-align: center;
+      font-family: var(--font-body);
+      font-size: 22px;
+      color: var(--color-white-50);
+    }
+    
+    @media (max-width: 809px) {
+      .footer-links-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+      }
+      .footer-col {
+        padding: 80px 40px;
+        align-items: center;
+        text-align: center;
+      }
+      .footer-massive-text {
+        font-size: 30vw;
+      }
+    }
+/* NEW TIMELINE STYLES */
+    .timeline-container-new {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      margin: 100px 0;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--color-bg-main);
+    }
+    
+    .timeline-container-new::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url('https://framerusercontent.com/images/6mcf62RlDfRfU61Yg5vb2pefpi4.png?width=256&height=256');
+      background-repeat: repeat;
+      background-size: 93.5px auto;
+      opacity: 0.13;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .tl-item {
+      position: relative;
+      z-index: 1;
+      padding: 40px 40px 40px 80px;
+      border-bottom: 1px solid var(--color-white-06);
+    }
+    
+    .tl-item:first-child {
+      border-top: 1px solid var(--color-white-06);
+    }
+
+    .tl-dot {
+      position: absolute;
+      left:  40px;
+      top: 50px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background-color: transparent;
+      z-index: 2;
+      transition: all 0.4s ease;
+    }
+
+    .tl-line {
+      position: absolute;
+      left:  45px;
+      top: 68px;
+      bottom: -50px; /* extends down to the next dot */
+      width: 1px;
+      background-color: rgba(255, 255, 255, 0.1);
+      z-index: 1;
+    }
+    
+    .tl-item:last-child .tl-line {
+      display: none; 
+    }
+
+    .tl-year {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.25);
+      line-height: 1;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      transition: color 0.3s ease;
+    }
+
+    .tl-label {
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.2);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      line-height: 1.4;
+    }
+
+    .tl-desc {
+      font-family: var(--font-base);
+      font-size: 18px;
+      font-weight: 300;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.3); /* Dimmer for inactive items */
+      margin-top: 24px;
+      transition: color 0.4s ease;
+      max-width: 100%;
+    }
+
+    /* ACTIVE STATE STYLES */
+    .tl-item.active .tl-dot {
+      background-color: var(--color-white);
+      border-color: var(--color-white);
+    }
+
+    .tl-item.active .tl-year {
+      color: var(--color-white);
+    }
+
+    .tl-item.active .tl-label {
+      color: var(--color-white);
+    }
+
+    .tl-item.active .tl-desc {
+      color: var(--color-white);
+    }
+  
+    /* --- AWARDS SECTION CSS --- */
+    .awards-container {
+      --color-border: rgba(255, 255, 255, 0.1);
+      --color-text-main: #ffffff;
+      --color-text-muted: rgba(255, 255, 255, 0.5);
+    }
+/* MAIN CONTAINER */
+    .awards-container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* TOP SECTION */
+    .awards-top {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--color-border);
+      min-height: auto;
+    }
+    .awards-top-content {
+      grid-column: 1 / span 3;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-body);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin-bottom: 0;
+    }
+    .section-label svg {
+      height: 10px;
+      width: auto;
+      fill: currentColor;
+    }
+    .massive-title {
+      font-family: var(--font-display);
+      font-size: 64px;
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      margin-bottom: 0;
+      max-width: 90%;
+    }
+    .subtitle {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--color-text-muted);
+      max-width: 85%;
+    }
+
+    /* AWARDS GRID */
+    .awards-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .award-card {
+      display: flex;
+      flex-direction: row;
+      border-right: 1px solid var(--color-border);
+      min-height: 500px;
+      border-bottom: 1px solid var(--color-border);
+    }
+    .award-card:last-child {
+      border-right: none;
+    }
+
+    /* GUTTER (LEFT NARROW COLUMN) */
+    .award-gutter {
+      width: 48px;
+      flex-shrink: 0;
+      border-right: 1px solid var(--color-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 30px 0;
+    }
+    .gutter-icon {
+      width: 24px;
+      height: auto;
+      min-height: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .gutter-icon svg {
+      width: 100%;
+      height: 100%;
+      fill: var(--color-text-main);
+    }
+    .gutter-text {
+      font-family: var(--font-body);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: var(--color-text-muted);
+      text-transform: uppercase;
+      white-space: nowrap;
+      transform: rotate(-90deg);
+    }
+    .gutter-bottom-icon svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--color-text-main);
+      stroke-width: 2;
+    }
+
+    /* CARD CONTENT */
+    .award-content {
+      flex: 1;
+      padding: 30px 40px;
+      display: flex;
+      flex-direction: column;
+    }
+    .award-title {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: auto;
+      margin-top: 0; /* aligned with logo */
+    }
+    
+    .meta-block {
+      margin-top: 40px;
+    }
+    .meta-label {
+      font-family: var(--font-body);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: var(--color-text-muted);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .meta-value {
+      font-size: 18px;
+      color: var(--color-text-main);
+      letter-spacing: 0.1em; /* For stars */
+    }
+    .meta-desc {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--color-text-muted);
+    }
+    
+    
+
+    @media (max-width: 1024px) {
+      .bg-grid-wrapper { grid-template-columns: repeat(2, 1fr); }
+      .awards-top { grid-template-columns: repeat(2, 1fr); }
+      .awards-top-content { grid-column: 1 / span 2; }
+      .awards-grid { grid-template-columns: repeat(2, 1fr); }
+      .award-card:nth-child(2) { border-right: none; }
+    }
+    @media (max-width: 768px) {
+      .bg-grid-wrapper { grid-template-columns: 1fr; }
+      .awards-top { grid-template-columns: 1fr; }
+      .awards-top-content { grid-column: 1; }
+      .awards-grid { grid-template-columns: 1fr; }
+      .award-card { border-right: none; border-bottom: 1px solid var(--color-border); }
+    }
+  
+    /* DARK STATS SECTION */
+    .dark-stats-wrapper {
+      width: 100%;
+      background-color: #060606;
+      color: #ffffff;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      z-index: 2;
+    }
+    .dark-stat-col {
+      padding: 60px 40px;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 280px;
+    }
+    .dark-stat-col:last-child {
+      border-right: none;
+    }
+    .dark-stat-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      width: 100%;
+    }
+    .dark-stat-number {
+      font-family: var(--font-display, "Geist", sans-serif);
+      font-size: 54px;
+      font-weight: 300;
+      letter-spacing: -0.02em;
+    }
+    .dark-stat-icon {
+      margin-top: 8px;
+    }
+    .dark-stat-desc {
+      font-family: var(--font-body, "Fragment Mono", monospace);
+      font-size: 11px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.6);
+      max-width: 90%;
+    }
+    @media (max-width: 1024px) {
+      .dark-stats-wrapper { grid-template-columns: repeat(2, 1fr); }
+      .dark-stat-col:nth-child(2) { border-right: none; }
+    }
+    @media (max-width: 768px) {
+      .dark-stats-wrapper { grid-template-columns: 1fr; }
+      .dark-stat-col { border-right: none; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+      .dark-stat-col:last-child { border-bottom: none; }
+    }
+
+  
+  
+    /* Header Nav Links */
+    .nav-link {
+      font-family: var(--font-base);
+      font-size: 13px;
+      color: var(--color-white-85);
+      text-decoration: none;
+      transition: all 0.2s ease;
+      font-weight: 400;
+    }
+    .nav-link:hover {
+      color: var(--color-white);
+    }
+    .nav-link.active {
+      color: var(--color-white);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-color: var(--color-white);
+      font-weight: 500;
+    }
+
+  
+    /* Cursor Dot Follower */
+    body {
+      cursor: default; /* Keep standard cursor, just add the dot beneath it */
+    }
+    .cursor-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--color-white);
+      border-radius: 50%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 99999;
+      transform: translate(-50%, -50%);
+      mix-blend-mode: difference;
+      transition: width 0.2s ease, height 0.2s ease, background-color 0.2s ease;
+      will-change: transform;
+    }
+    .cursor-dot.hovering {
+      width: 48px;
+      height: 48px;
+      background-color: rgba(255, 255, 255, 1);
+      /* Mix blend mode difference makes white become inverted on backgrounds */
+    }
+
+  
+    
+
+  
+    /* About Text Scrub Animation */
+    .about-text p {
+      color: rgba(255, 255, 255, 0.15); /* Dim text initially */
+    }
+    .scrub-word {
+      transition: color 0.1s ease-out;
+      /* Ensure strong tags inside words retain their weight but adapt color */
+    }
+    .scrub-word.highlighted {
+      color: var(--color-white);
+    }
+    .about-text strong .scrub-word.highlighted {
+      color: var(--color-white); /* Keeps the strong highlight crisp */
+    }
+    .about-text strong {
+      color: inherit; /* inherit dimness until highlighted */
+    }
+
+  
+    /* Flag Wave Animation */
+    @keyframes wave-flag {
+      0% { transform: translateX(0) skewX(0deg); }
+      25% { transform: translateX(-3px) skewX(-12deg); }
+      75% { transform: translateX(3px) skewX(12deg); }
+      100% { transform: translateX(0) skewX(0deg); }
+    }
+    .wave-flag {
+      display: inline-block;
+      font-size: 20px; /* Increased size */
+      transform-origin: 70% 70%;
+      animation: wave-flag 2.5s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- GLOBAL PRELOADER -->
+  <div id="global-preloader" style="position: fixed; inset: 0; z-index: 999999; background-color: #060606; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #ffffff; font-family: var(--font-heading, sans-serif); transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);">
+    <div style="font-size: 56px; font-weight: 600; letter-spacing: -0.02em; overflow: hidden; height: 80px; display: flex; align-items: center; justify-content: center;">
+      <div id="preloader-word">Design</div>
+    </div>
+    <div style="position: absolute; bottom: 24px; right: 40px; font-size: 14px; font-weight: 500; font-family: var(--font-body, sans-serif); letter-spacing: 0.05em;">
+      <span id="preloader-percentage">0%</span>
+    </div>
+    <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 2px; background: rgba(255,255,255,0.1);">
+      <div id="preloader-bar" style="height: 100%; width: 0%; background: #ffffff; transition: width 0.1s linear;"></div>
+    </div>
+  </div>
+  <!-- /GLOBAL PRELOADER -->
+  <script>
+    if (sessionStorage.getItem('preloaderShown')) {
+      document.getElementById('global-preloader').style.display = 'none';
+    } else {
+      sessionStorage.setItem('preloaderShown', 'true');
+    }
+  </script>
+
+  <!-- Global Noise Overlay -->
+  <div class="global-noise"></div>
+
+
+  <!-- Background Grid -->
+  <div class="bg-grid-wrapper">
+    <div class="bg-grid-line"></div>
+    <div class="bg-grid-line"></div>
+    <div class="bg-grid-line"></div>
+  </div>
+
+  
+  <!-- TOP HEADER NAV -->
+  <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 999; padding: 24px 40px; display: flex; align-items: center; justify-content: space-between; box-sizing: border-box; background-color: rgba(6, 6, 6, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); pointer-events: auto; transition: padding 0.3s ease;">
+    <div style="font-family: var(--font-heading); font-size: 28px; font-weight: 900; letter-spacing: -0.05em; color: var(--color-white); line-height: 1; pointer-events: auto; cursor: pointer;">
+      Rajat Bhandari
+    </div>
+  
+    <nav style="display: flex; gap: 32px; pointer-events: auto;">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#case-studies" class="nav-link">Case Study</a>
+      <a href="#philosophy" class="nav-link">Design Philosophy</a>
+      <a href="#experience" class="nav-link">Professional Experience</a>
+    </nav>
+  </header>
+
+  <section class="hero-section" id="home">
+
+  <!-- Background Video & Noise -->
+  <div class="hero-bg-wrapper">
+    
+    <div class="hero-video-container">
+      <video src="https://framerusercontent.com/assets/9PJB6pimDu8LsjZi85rDKOpOc.mp4" loop autoplay muted playsinline></video>
+    </div>
+  </div>
+
+      <div class="hero-inner-container parallax" data-speed="0.3">
+      <div class="hero-content-wrapper">
+        <h1 class="h1">Shape ambiguity.<br>Empower teams.<br>Build systems.</h1>
+      </div>
+          </div>
+    </section>
+
+
+
+  
+  
+
+
+<div class="layout-container">
+    
+    <!-- HERO SECTION -->
+    
+
+    
+  
+
+
+<!-- ABOUT ME SECTION -->
+    <section class="about-section">
+      <div class="about-label-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16.562">
+          <path d="M 7.998 4 L 80.998 4 L 80.998 13 L 7.998 13 Z" fill="transparent"></path>
+          <path d="M 56.561 14.72 L 40.21 0 L 38.553 1.84 L 54.903 16.561 Z M 64.021 14.72 L 47.672 0 L 46.014 1.84 L 62.364 16.561 Z M 71.482 14.72 L 55.133 0 L 53.475 1.84 L 69.825 16.561 Z M 78.943 14.72 L 62.594 0 L 60.936 1.84 L 77.286 16.561 Z M 86.404 14.72 L 70.055 0 L 68.397 1.84 L 84.747 16.561 Z M 93.865 14.72 L 77.516 0 L 75.858 1.84 L 92.208 16.561 Z M 48.85 14.72 L 32.5 0 L 30.842 1.84 L 47.192 16.561 Z M 41.138 14.72 L 24.79 0 L 23.131 1.84 L 39.481 16.561 Z M 33.428 14.72 L 17.078 0 L 15.421 1.84 L 31.771 16.561 Z M 25.717 14.72 L 9.367 0 L 7.711 1.84 L 24.058 16.562 Z M 18.006 14.72 L 1.656 0 L 0 1.84 L 16.348 16.562 Z"></path>
+        </svg>
+        <span class="about-label">ABOUT ME</span>
+      </div>
+      
+      <div class="about-text">
+        <p>I’m a design Leader with 10+ years of experience at the intersection of people, technology, and business, specializing in B2B enterprise products across US healthcare, CRM, and sales. I care about the people behind the workflows understanding their needs, operational constraints, and real-world context to make complex systems clearer and more functional.</p>
+        <p>Today, I split my time between managing people and shaping products. At <strong style="color: #fff; font-weight: 500;">UST</strong>, Scaled leadership scope over two years to manage a multidisciplinary organization of 50+ members including designers, developers, QA engineers, and hardware lab assistants aligning cross-functional execution across end-to-end delivery. At <strong style="color: #fff; font-weight: 500;">Dell Technologies</strong>, I work as an embedded Principal Product Designer, leading pre- and post-purchase seller journeys such as Orders and Purchase Order management supporting <strong style="color: #fff; font-weight: 500;">$100M+</strong> in project value.</p>
+      </div>
+    </section>
+
+
+
+  </div>
+
+<section class="cs-section" id="case-studies">
+  <!-- Inner Background Grid for CS Section -->
+  <div style="position: absolute; inset: 0; z-index: 0; display: flex; justify-content: space-evenly; pointer-events: none;">
+    <div style="width: 1px; height: 100%; background-color: var(--color-black-06);"></div>
+    <div style="width: 1px; height: 100%; background-color: var(--color-black-06);"></div>
+    <div style="width: 1px; height: 100%; background-color: var(--color-black-06);"></div>
+  </div>
+
+    
+    <div style="background-color: #e5e5e5; position: relative; z-index: 2; padding-top: 100px;">
+<!-- Header Aligned to Col 2 & 3 -->
+    <div class="cs-header-grid">
+      <div class="cs-header-content parallax" data-speed="0.1">
+        <div class="cs-label-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16.562">
+            <path d="M 7.998 4 L 80.998 4 L 80.998 13 L 7.998 13 Z" fill="transparent"></path>
+            <path d="M 56.561 14.72 L 40.21 0 L 38.553 1.84 L 54.903 16.561 Z M 64.021 14.72 L 47.672 0 L 46.014 1.84 L 62.364 16.561 Z M 71.482 14.72 L 55.133 0 L 53.475 1.84 L 69.825 16.561 Z M 78.943 14.72 L 62.594 0 L 60.936 1.84 L 77.286 16.561 Z M 86.404 14.72 L 70.055 0 L 68.397 1.84 L 84.747 16.561 Z M 93.865 14.72 L 77.516 0 L 75.858 1.84 L 92.208 16.561 Z M 48.85 14.72 L 32.5 0 L 30.842 1.84 L 47.192 16.561 Z M 41.138 14.72 L 24.79 0 L 23.131 1.84 L 39.481 16.561 Z M 33.428 14.72 L 17.078 0 L 15.421 1.84 L 31.771 16.561 Z M 25.717 14.72 L 9.367 0 L 7.711 1.84 L 24.058 16.562 Z M 18.006 14.72 L 1.656 0 L 0 1.84 L 16.348 16.562 Z"></path>
+          </svg>
+          <span class="cs-label">CASE STUDIES</span>
+        </div>
+                <p class="p-header">Enterprise | B2B | Saas | US Healthcare | Sales | Design System</p>
+      </div>
+    </div>
+</div>
+
+    <!-- Table Rows -->
+    <a href="POA.html" class="cs-row">
+      <div class="cs-col cs-logo parallax" data-speed="0.15">
+        <img src="./LOGO/Dell.png" alt="Dell">
+      </div>
+      <div class="cs-col cs-year">
+        <div>//2023</div>
+        <div class="cs-metric">3.5X</div>
+        <div class="cs-metric-label">Faster Order Creation</div>
+      </div>
+      <div class="cs-col cs-info">
+        <div class="cs-title">Dell Sales Application: PO Assistant</div>
+        <div class="cs-desc">Spearheaded the <strong>0-1</strong> design of Dell’s PO Assistant, automating <strong>3-way</strong> reconciliation. This custom tool boosted order creation by <strong>3.5x</strong> and cut turnaround time across the enterprise supply chain by <strong>71%</strong>.</div>
+      </div>
+      <div class="cs-col cs-arrow">>></div>
+    </a>
+
+    <a href="darkmode.html" class="cs-row">
+      <div class="cs-col cs-logo parallax" data-speed="0.15">
+        <img src="./LOGO/Dell.png" alt="Dell">
+      </div>
+      <div class="cs-col cs-year">
+        <div>//2024</div>
+        <div class="cs-metric">63%</div>
+        <div class="cs-metric-label">Adoption of theme</div>
+      </div>
+      <div class="cs-col cs-info">
+        <div class="cs-title">DSA Dark Mode: Design System</div>
+        <div class="cs-desc">From a failing <strong>30%</strong> Slate palette to an evidence-backed neutral grey architecture. Built cross-functional consensus with brand leadership, resulting in <strong>71%</strong> user preference.</div>
+      </div>
+      <div class="cs-col cs-arrow">>></div>
+    </a>
+
+    <a href="aakar.html" class="cs-row">
+      <div class="cs-col cs-logo parallax" data-speed="0.15">
+        <img src="./LOGO/UST.png" alt="UST">
+      </div>
+      <div class="cs-col cs-year">
+        <div>//2023</div>
+        <div class="cs-metric">20%</div>
+        <div class="cs-metric-label">increase in client satisfaction</div>
+      </div>
+      <div class="cs-col cs-info">
+        <div class="cs-title">Aakar: Design Capability Program</div>
+        <div class="cs-desc"><strong>14-month</strong> design competency framework designed for <strong>23</strong> designers, standardizing hiring rubrics, leveling, and promotion calibration.</div>
+      </div>
+      <div class="cs-col cs-arrow">>></div>
+    </a>
+
+    <a href="USHealthcare.html" class="cs-row">
+      <div class="cs-col cs-logo parallax" data-speed="0.15">
+        <img src="./LOGO/Mirra.png" alt="Mirra" style="height: 96px;">
+      </div>
+      <div class="cs-col cs-year">
+        <div>//2019 - 2021</div>
+        <div class="cs-metric">15+</div>
+        <div class="cs-metric-label">Projects</div>
+      </div>
+      <div class="cs-col cs-info">
+        <div class="cs-title">US Healthcare Enterprise Product Ecosystm</div>
+        <div class="cs-desc"><strong>0-to-1</strong> transformation of manual healthcare operations into automated enterprise portals, driving a <strong>90%</strong> efficiency improvement and architecting a HIPAA-compliant design system with <strong>15+</strong> products.</div>
+      </div>
+      <div class="cs-col cs-arrow">>></div>
+    </a>
+
+  </section>
+
+
+  
+
+
+
+
+
+<!-- DESIGN PHILOSOPHY SECTION -->
+  <section class="philosophy-section" id="philosophy" style="width: 100%; position: relative; z-index: 1; display: flex; flex-direction: column;">
+    
+    <!-- Top Area -->
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--color-white-06);">
+      <div></div>
+      <div style="grid-column: 2 / span 2; padding: 120px 40px; display: flex; flex-direction: column; gap: 24px;">
+        <div style="display: inline-flex; align-items: center; gap: 8px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16.562" style="height: 8px; width: auto; fill: var(--color-white);">
+            <path d="M 7.998 4 L 80.998 4 L 80.998 13 L 7.998 13 Z" fill="transparent"></path>
+            <path d="M 56.561 14.72 L 40.21 0 L 38.553 1.84 L 54.903 16.561 Z M 64.021 14.72 L 47.672 0 L 46.014 1.84 L 62.364 16.561 Z M 71.482 14.72 L 55.133 0 L 53.475 1.84 L 69.825 16.561 Z M 78.943 14.72 L 62.594 0 L 60.936 1.84 L 77.286 16.561 Z M 86.404 14.72 L 70.055 0 L 68.397 1.84 L 84.747 16.561 Z M 93.865 14.72 L 77.516 0 L 75.858 1.84 L 92.208 16.561 Z M 48.85 14.72 L 32.5 0 L 30.842 1.84 L 47.192 16.561 Z M 41.138 14.72 L 24.79 0 L 23.131 1.84 L 39.481 16.561 Z M 33.428 14.72 L 17.078 0 L 15.421 1.84 L 31.771 16.561 Z M 25.717 14.72 L 9.367 0 L 7.711 1.84 L 24.058 16.562 Z M 18.006 14.72 L 1.656 0 L 0 1.84 L 16.348 16.562 Z"></path>
+          </svg>
+          <span style="font-family: var(--font-body); font-size: 18px; color: var(--color-white-65); letter-spacing: 0.1em; text-transform: uppercase;">DESIGN PHILOSOPHY</span>
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: 42px; font-weight: 400; color: var(--color-white); line-height: 1.1em; letter-spacing: -0.03em; margin: 0; max-width: 600px;">
+        <div class="parallax" data-speed="0.15">Great UX isn’t about chasing a theoretical ideal. It’s about delivering the most compatible solution. True design value emerges when user needs align seamlessly with business goals, strategic vision, technical systems, and operational realities.</div>
+        </h2>
+      </div>
+      <div></div>
+    </div>
+    
+    
+    
+  </section>
+
+
+  <!-- TIMELINE SECTION -->
+  <div class="awards-container">
+    
+    <!-- Top Header Area -->
+    <section class="awards-top">
+      <div class="awards-top-content parallax" data-speed="0.1"> <!-- Col 2 & 3 -->
+                <div style="display: inline-flex; align-items: center; gap: 8px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16.562" style="height: 8px; width: auto; fill: var(--color-white);">
+            <path d="M 7.998 4 L 80.998 4 L 80.998 13 L 7.998 13 Z" fill="transparent"></path>
+            <path d="M 56.561 14.72 L 40.21 0 L 38.553 1.84 L 54.903 16.561 Z M 64.021 14.72 L 47.672 0 L 46.014 1.84 L 62.364 16.561 Z M 71.482 14.72 L 55.133 0 L 53.475 1.84 L 69.825 16.561 Z M 78.943 14.72 L 62.594 0 L 60.936 1.84 L 77.286 16.561 Z M 86.404 14.72 L 70.055 0 L 68.397 1.84 L 84.747 16.561 Z M 93.865 14.72 L 77.516 0 L 75.858 1.84 L 92.208 16.561 Z M 48.85 14.72 L 32.5 0 L 30.842 1.84 L 47.192 16.561 Z M 41.138 14.72 L 24.79 0 L 23.131 1.84 L 39.481 16.561 Z M 33.428 14.72 L 17.078 0 L 15.421 1.84 L 31.771 16.561 Z M 25.717 14.72 L 9.367 0 L 7.711 1.84 L 24.058 16.562 Z M 18.006 14.72 L 1.656 0 L 0 1.84 L 16.348 16.562 Z"></path>
+          </svg>
+          <span style="font-family: var(--font-body); font-size: 18px; color: var(--color-white); letter-spacing: 0.1em; text-transform: uppercase;">AWARDS & RECOGNITION</span>
+        </div>
+        
+      </div>
+      <div></div> <!-- Col 4 -->
+    </section>
+
+    <!-- 4-Column Grid -->
+    <section class="awards-grid">
+
+      <div class="award-card">
+        <div class="award-gutter">
+          <div class="gutter-icon"></div>
+          <div class="gutter-text">UST</div>
+          <div class="gutter-bottom-icon"></div>
+        </div>
+        <div class="award-content parallax" data-speed="0.08">
+          <h3 class="award-title">Top Talent Executive</h3>
+          <div class="meta-block">
+            <div class="meta-label">YEAR</div>
+            <div class="meta-value">2025</div>
+          </div>
+          <div class="meta-block">
+            <div class="meta-label">QUOTE</div>
+            <p class="meta-desc">"Hearty congratulations on your outstanding contributions. We sincerely appreciate your continuous drive to go above and beyond what is expected. Your dedication stands out and makes a tangible difference."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="award-card">
+        <div class="award-gutter">
+          <div class="gutter-icon"></div>
+          <div class="gutter-text">UST × DELL</div>
+          <div class="gutter-bottom-icon"></div>
+        </div>
+        <div class="award-content parallax" data-speed="0.08">
+          <h3 class="award-title">3x Shining Star</h3>
+          <div class="meta-block">
+            <div class="meta-label">YEAR</div>
+            <div class="meta-value">2023, 2025</div>
+          </div>
+          <div class="meta-block">
+            <div class="meta-label">QUOTE</div>
+            <p class="meta-desc">"Thank you for your immense dedication. Your leadership on the DA Dark Mode initiative, backed by thorough research and cross-team validation, was a pivotal contribution. You consistently go above and beyond."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="award-card">
+        <div class="award-gutter">
+          <div class="gutter-icon"></div>
+          <div class="gutter-text">UST × DELL</div>
+          <div class="gutter-bottom-icon"></div>
+        </div>
+        <div class="award-content parallax" data-speed="0.08">
+          <h3 class="award-title">Super Star</h3>
+          <div class="meta-block">
+            <div class="meta-label">YEAR</div>
+            <div class="meta-value">2024</div>
+          </div>
+          <div class="meta-block">
+            <div class="meta-label">QUOTE</div>
+            <p class="meta-desc">"Rajat demonstrated incredible focus and dedication in delivering critical assignments for the global GoP program. He consistently ensures on-time delivery with close attention to quality while acting as a highly collaborative partner."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="award-card">
+        <div class="award-gutter">
+          <div class="gutter-icon">
+             
+          </div>
+          <div class="gutter-text">Obbserv</div>
+          <div class="gutter-bottom-icon"></div>
+        </div>
+        <div class="award-content parallax" data-speed="0.08">
+          <h3 class="award-title">Most Productive Team</h3>
+          <div class="meta-block">
+            <div class="meta-label">YEAR</div>
+            <div class="meta-value">2018</div>
+          </div>
+          <div class="meta-block">
+            <div class="meta-label">QUOTE</div>
+            <p class="meta-desc">"The seamless functionality and intuitive design of the new portal perfectly showcase your exceptional skills. This platform is a massive asset to our team and wouldn't have been possible without your hard work."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    
+
+  </div>
+
+  <section class="timeline-container-new" id="experience">
+
+    <!-- Section Header -->
+    <div style="position: relative; z-index: 1; padding: 40px; border-top: 1px solid var(--color-white-06); display: flex; align-items: center; gap: 8px;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16.562" style="height: 8px; width: auto; fill: var(--color-white);">
+        <path d="M 7.998 4 L 80.998 4 L 80.998 13 L 7.998 13 Z" fill="transparent"></path>
+        <path d="M 56.561 14.72 L 40.21 0 L 38.553 1.84 L 54.903 16.561 Z M 64.021 14.72 L 47.672 0 L 46.014 1.84 L 62.364 16.561 Z M 71.482 14.72 L 55.133 0 L 53.475 1.84 L 69.825 16.561 Z M 78.943 14.72 L 62.594 0 L 60.936 1.84 L 77.286 16.561 Z M 86.404 14.72 L 70.055 0 L 68.397 1.84 L 84.747 16.561 Z M 93.865 14.72 L 77.516 0 L 75.858 1.84 L 92.208 16.561 Z M 48.85 14.72 L 32.5 0 L 30.842 1.84 L 47.192 16.561 Z M 41.138 14.72 L 24.79 0 L 23.131 1.84 L 39.481 16.561 Z M 33.428 14.72 L 17.078 0 L 15.421 1.84 L 31.771 16.561 Z M 25.717 14.72 L 9.367 0 L 7.711 1.84 L 24.058 16.562 Z M 18.006 14.72 L 1.656 0 L 0 1.84 L 16.348 16.562 Z"></path>
+      </svg>
+      <span style="font-family: var(--font-body); font-size: 18px; color: var(--color-white); letter-spacing: 0.1em; text-transform: uppercase;">EXPERIENCE TIMELINE</span>
+    </div>
+
+    
+    <!-- Item 1 (Active / Present) -->
+    <div class="tl-item active">
+      <div class="tl-dot"></div>
+      <div class="tl-line"></div>
+      <div class="tl-year parallax" data-speed="0.12">2022 &mdash; Present</div>
+      <div class="tl-label">UST &times; Dell Technologies<br>Project Manager</div>
+      <div class="tl-desc">
+        Scaled leadership scope over two years to manage a multidisciplinary organization of 50+ members at UST, aligning cross-functional execution across end-to-end delivery. Concurrently serving as an embedded Principal Product Designer at Dell Technologies, leading pre- and post-purchase seller journeys supporting $100M+ in project value.
+      </div>
+    </div>
+    
+    <!-- Item 2 -->
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-line"></div>
+      <div class="tl-year parallax" data-speed="0.12">2019 &mdash; 2022</div>
+      <div class="tl-label">Mirra Healthcare<br>UX Lead</div>
+      <div class="tl-desc">
+        Directed a 10-person design team owning the digital product portfolio across the US Healthcare ecosystem (Payer, Provider, Patient). Led 0-to-1 replacement of manual spreadsheet operations with automated enterprise portals, delivering a 90% efficiency improvement across patient census tracking and architecting a unified HIPAA-compliant design system.
+      </div>
+    </div>
+    
+    <!-- Item 3 -->
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-line"></div>
+      <div class="tl-year parallax" data-speed="0.12">2018 &mdash; 2019</div>
+      <div class="tl-label">K-Arogia Advisory Services<br>UX &amp; UI Designer</div>
+      <div class="tl-desc">
+        Conceptualized and shipped end-to-end operational software for hospital networks as sole designer, including clinical analytics dashboards and the "3-2-9" post-discharge care management tool.
+      </div>
+    </div>
+    
+    <!-- Item 4 -->
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-line"></div>
+      <div class="tl-year parallax" data-speed="0.12">2018</div>
+      <div class="tl-label">Kansoftware<br>UX &amp; UI Designer</div>
+      <div class="tl-desc">
+        Built native client UI for the Jival mobile app in Udaipur, establishing strong practical engineering foundations across mobile component lifecycles, layout rendering performance, and user interaction mechanics.
+      </div>
+    </div>
+    
+    <!-- Item 5 -->
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-line"></div>
+      <div class="tl-year parallax" data-speed="0.12">2016 &mdash; 2018</div>
+      <div class="tl-label">Obbserv Online Services<br>Android Developer to Founding UI/UX Designer</div>
+      <div class="tl-desc">
+        Served as the first UX designer for GoodDot (India's pioneering plant-based meat alternative brand), architecting v1.0 of the consumer e-commerce web platform and conversion checkout funnel from the ground up. Transitioned from Android engineering into full-stack product design, delivering production applications (awarded Most Productive Team Award).
+      </div>
+    </div>
+    
+  </section>
+
+<!-- FOOTER SECTION -->
+  <footer class="site-footer">
+    
+    
+        <div class="footer-links-grid" style="position: relative; z-index: 1;">
+      <!-- Col 1: Quick Links -->
+      <div class="footer-col">
+        <div class="footer-heading">QUICK LINKS</div>
+        <a href="#home">Home</a>
+        <a href="#case-studies">Case Study</a>
+        <a href="#philosophy">Design Philosophy</a>
+        <a href="#experience">Professional Experience</a>
+      </div>
+      
+      <!-- Col 2: Contact -->
+      <div class="footer-col">
+        <div class="footer-heading">CONTACT</div>
+        <a href="tel:+917597347948">Mobile: +91 7597347948</a>
+        <a href="mailto:Rajat.Bhandari@ust.com" style="text-decoration: none;">Email: Rajat.Bhandari@ust.com</a>
+        <a href="https://www.linkedin.com/in/rajat-bhandari46" target="_blank" style="text-decoration: none;">LinkedIn</a>
+      </div>
+      
+      <!-- Col 3: Image -->
+      <div class="footer-col col-logo" style="padding: 0; width: 100%; height: 100%;">
+        <img src="profile.png" alt="Profile Portrait" style="width: 100%; height: 100%; display: block; object-fit: cover;">
+      </div>
+      <!-- Col 4: Empty -->
+      <div class="footer-col">
+        <div style="font-family: var(--font-heading); font-size: 48px; font-weight: 900; letter-spacing: -0.05em; color: #e5e5e5; line-height: 0.8;">
+          Rajat<br>Bhandari
+        </div>
+        <div style="font-family: var(--font-body); font-size: 14px; color: var(--color-white-65); margin-top: 24px; letter-spacing: 0.05em; display: flex; align-items: center; gap: 8px;">
+          Bangalore, India <span class="wave-flag">🇮🇳</span>
+        </div>
+      </div>
+    </div>
+    
+    
+    
+    <div style="width: 100%; height: 1px; background-color: var(--color-white-06); position: relative; z-index: 1;"></div>
+    <div class="footer-copyright" style="display: flex; align-items: center; justify-content: center; gap: 6px;">
+      Build with Antigravity 
+      <svg viewBox="0 0 24 24" style="width: 28px; height: 28px; fill: currentColor;">
+        <path d="M12 0C12 6.627 17.373 12 24 12C17.373 12 12 17.373 12 24C12 17.373 6.627 12 0 12C6.627 12 12 6.627 12 0Z"/>
+      </svg>
+    </div>
+  </footer>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const items = document.querySelectorAll('.tl-item');
+      if (items.length === 0) return;
+      
+      // Default state
+      items.forEach(item => item.classList.remove('active'));
+      items[0].classList.add('active');
+
+      const handleScroll = () => {
+        let currentItem = items[0];
+        
+        const scrollY = window.scrollY || window.pageYOffset;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        
+        // EDGE CASE 1: Absolute top of page
+        if (scrollY <= 50) {
+          currentItem = items[0];
+        }
+        // EDGE CASE 2: Absolute bottom of page
+        else if (scrollY >= maxScroll - 50) {
+          currentItem = items[items.length - 1];
+        }
+        // STANDARD TRACKING
+        else {
+          let minDistance = Infinity;
+          const triggerLine = window.innerHeight * 0.45; // slightly lower than center
+          
+          items.forEach(item => {
+            const rect = item.getBoundingClientRect();
+            // Compare the vertical center of the item to the trigger line
+            const itemCenter = rect.top + (rect.height / 2);
+            const distance = Math.abs(itemCenter - triggerLine);
+            
+            if (distance < minDistance) {
+              minDistance = distance;
+              currentItem = item;
+            }
+          });
+        }
+
+        // Apply classes
+        items.forEach(item => {
+          if (item === currentItem) {
+            item.classList.add('active');
+          } else {
+            item.classList.remove('active');
+          }
+        });
+      };
+
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            handleScroll();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      });
+      
+      handleScroll();
+    });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const sections = document.querySelectorAll("section[id]");
+      const navLinks = document.querySelectorAll("nav a.nav-link");
+
+      // Set up the IntersectionObserver
+      const observer = new IntersectionObserver((entries) => {
+        // We find the entry that is currently intersecting
+        // If multiple are intersecting, we take the one with the highest intersection ratio
+        // Actually, just looping is fine for most cases.
+        let currentSection = "";
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            currentSection = entry.target.getAttribute('id');
+          }
+        });
+        
+        if (currentSection) {
+          navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + currentSection) {
+              link.classList.add('active');
+            }
+          });
+        }
+      }, { 
+        root: null,
+        rootMargin: "-20% 0px -75% 0px", // Triggers when section is near the top of the viewport
+        threshold: 0 
+      });
+
+      sections.forEach(sec => observer.observe(sec));
+    });
+  </script>
+
+  <!-- Cursor Follower JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const dot = document.createElement('div');
+      dot.classList.add('cursor-dot');
+      document.body.appendChild(dot);
+      
+      let mouseX = window.innerWidth / 2;
+      let mouseY = window.innerHeight / 2;
+      let dotX = mouseX;
+      let dotY = mouseY;
+      
+      document.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+      });
+      
+      // Smooth interpolation (lerp)
+      const animateDot = () => {
+        dotX += (mouseX - dotX) * 0.15; // The smaller the multiplier, the longer the trail/delay
+        dotY += (mouseY - dotY) * 0.15;
+        dot.style.transform = `translate(${dotX}px, ${dotY}px) translate(-50%, -50%)`;
+        requestAnimationFrame(animateDot);
+      };
+      animateDot();
+      
+      // Expand on hoverable elements
+      const hoverables = document.querySelectorAll('a, button, .hover-target');
+      hoverables.forEach(el => {
+        el.addEventListener('mouseenter', () => dot.classList.add('hovering'));
+        el.addEventListener('mouseleave', () => dot.classList.remove('hovering'));
+      });
+    });
+  </script>
+
+
+  <!-- Number Counter Animation -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const numberElements = document.querySelectorAll('.stats-number, .dark-stat-number');
+      
+      const animateValue = (obj, start, end, duration, prefix, suffix) => {
+        let startTimestamp = null;
+        const step = (timestamp) => {
+          if (!startTimestamp) startTimestamp = timestamp;
+          const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+          // Ease out cubic
+          const easeProgress = 1 - Math.pow(1 - progress, 3);
+          const currentVal = Math.floor(easeProgress * (end - start) + start);
+          obj.innerHTML = `${prefix}${currentVal}${suffix}`;
+          
+          if (progress < 1) {
+            obj.animationFrame = window.requestAnimationFrame(step);
+          } else {
+            obj.innerHTML = `${prefix}${end}${suffix}`;
+          }
+        };
+        // Cancel any existing animation on this element to prevent fighting
+        if (obj.animationFrame) {
+          window.cancelAnimationFrame(obj.animationFrame);
+        }
+        obj.animationFrame = window.requestAnimationFrame(step);
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          const el = entry.target;
+          
+          // Initialize data attributes if not already set
+          if (!el.hasAttribute('data-target')) {
+            const text = el.innerText.trim();
+            const match = text.match(/^(\D*)(\d+)(.*)$/);
+            if (match) {
+              el.setAttribute('data-prefix', match[1] || '');
+              el.setAttribute('data-target', match[2]);
+              el.setAttribute('data-suffix', match[3] || '');
+            } else {
+              el.setAttribute('data-target', 'none');
+            }
+          }
+
+          if (entry.isIntersecting && el.getAttribute('data-target') !== 'none') {
+            const prefix = el.getAttribute('data-prefix');
+            const targetNum = parseInt(el.getAttribute('data-target'), 10);
+            const suffix = el.getAttribute('data-suffix');
+            
+            // Set initial value so it snaps to 0 right before animating
+            el.innerHTML = `${prefix}0${suffix}`;
+            
+            // Animate over 2 seconds
+            animateValue(el, 0, targetNum, 2000, prefix, suffix);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -10% 0px" });
+
+      numberElements.forEach(el => observer.observe(el));
+    });
+  </script>
+
+  <!-- Parallax Scroll Effect JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const parallaxElements = document.querySelectorAll('.parallax');
+      
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            const scrolled = window.scrollY;
+            
+            parallaxElements.forEach(el => {
+              const speed = parseFloat(el.getAttribute('data-speed')) || 0.2;
+              
+              // Only apply parallax if the element is near/in the viewport to save performance
+              const rect = el.parentElement.getBoundingClientRect();
+              if (rect.top < window.innerHeight && rect.bottom > 0) {
+                // Calculate distance from center of screen (optional, but simple scrollY is fine for hero)
+                // For elements further down, we want their transform to be 0 when they are in center of screen
+                const elementCenter = rect.top + (rect.height / 2);
+                const viewportCenter = window.innerHeight / 2;
+                const offset = elementCenter - viewportCenter;
+                
+                // Use absolute scrollY for hero (since it's at top), and relative offset for items further down
+                const isHero = el.classList.contains('hero-inner-container');
+                const transformVal = isHero ? (scrolled * speed) : (offset * speed);
+                
+                el.style.transform = `translateY(${transformVal}px)`;
+              }
+            });
+            ticking = false;
+          });
+          ticking = true;
+        }
+      });
+    });
+  </script>
+
+  <!-- Scroll Scrub Reveal JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const aboutText = document.querySelector('.about-text');
+      if (!aboutText) return;
+
+      // Robust function to split text nodes into word spans while preserving HTML structure
+      const processNode = (node) => {
+        if (node.nodeType === 3) { // Text node
+          const words = node.nodeValue.split(/(\s+)/); // Preserve whitespace
+          const fragment = document.createDocumentFragment();
+          words.forEach(w => {
+            if (w.trim() === '') {
+              fragment.appendChild(document.createTextNode(w));
+            } else {
+              const span = document.createElement('span');
+              span.className = 'scrub-word';
+              span.textContent = w;
+              fragment.appendChild(span);
+            }
+          });
+          return fragment;
+        } else if (node.nodeType === 1) { // Element node (e.g. <strong>)
+          const childNodes = Array.from(node.childNodes);
+          node.innerHTML = '';
+          childNodes.forEach(child => {
+            node.appendChild(processNode(child));
+          });
+          return node;
+        }
+      };
+
+      const pTags = aboutText.querySelectorAll('p');
+      pTags.forEach(p => {
+        const childNodes = Array.from(p.childNodes);
+        p.innerHTML = '';
+        childNodes.forEach(child => {
+          p.appendChild(processNode(child));
+        });
+      });
+
+      const scrubWords = aboutText.querySelectorAll('.scrub-word');
+      
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            const rect = aboutText.getBoundingClientRect();
+            const windowHeight = window.innerHeight;
+            
+            // Animation starts when the top of the text block is 85% down the screen
+            // Animation ends when the top of the text block is 25% down the screen
+            const start = windowHeight * 0.85;
+            const end = windowHeight * 0.25;
+            
+            let progress = (start - rect.top) / (start - end);
+            progress = Math.max(0, Math.min(1, progress));
+            
+            const totalWords = scrubWords.length;
+            const highlightedCount = Math.floor(progress * totalWords);
+            
+            scrubWords.forEach((word, index) => {
+              if (index < highlightedCount) {
+                word.classList.add('highlighted');
+              } else {
+                word.classList.remove('highlighted');
+              }
+            });
+            
+            ticking = false;
+          });
+          ticking = true;
+        }
+      });
+      
+      // Trigger once on load in case it's already in view
+      window.dispatchEvent(new Event('scroll'));
+    });
+  </script>
+
+  <!-- PRELOADER LOGIC -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const words = ["Design", "डिज़ाइन", "تصميم", "デザイン", "Conception", "Diseño", "디자인", "Gestaltung", "Design"];
+      const wordEl = document.getElementById("preloader-word");
+      const percentEl = document.getElementById("preloader-percentage");
+      const barEl = document.getElementById("preloader-bar");
+      const preloader = document.getElementById("global-preloader");
+
+      if (!preloader || preloader.style.display === 'none') return;
+
+      let currentWordIndex = 0;
+      let progress = 0;
+      const duration = 2200; // 2.2 seconds total loading time
+      const intervalTime = duration / (words.length - 1);
+
+      // Word Cycle
+      const wordInterval = setInterval(() => {
+        currentWordIndex++;
+        if (currentWordIndex < words.length) {
+          wordEl.innerText = words[currentWordIndex];
+        }
+      }, intervalTime);
+
+      // Progress Bar & Percentage
+      const startTime = performance.now();
+      function updateProgress(currentTime) {
+        const elapsed = currentTime - startTime;
+        progress = Math.min((elapsed / duration) * 100, 100);
+        
+        percentEl.innerText = Math.floor(progress) + "%";
+        barEl.style.width = progress + "%";
+        
+        if (progress < 100) {
+          requestAnimationFrame(updateProgress);
+        } else {
+          clearInterval(wordInterval);
+          wordEl.innerText = "Design"; // Ensure it ends on English
+          
+          // Slide up reveal
+          setTimeout(() => {
+            preloader.style.transform = "translateY(-100vh)";
+            // Allow scrolling again if we locked it (optional, but site naturally handles it)
+            setTimeout(() => preloader.remove(), 800);
+          }, 300); // Slight pause at 100%
+        }
+      }
+      
+      // Prevent scrolling while preloader is active
+      document.body.style.overflow = "hidden";
+      setTimeout(() => {
+        document.body.style.overflow = "";
+      }, duration + 300);
+
+      requestAnimationFrame(updateProgress);
+    });
+  </script>
+
+</body>
+</html>
